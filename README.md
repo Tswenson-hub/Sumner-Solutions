@@ -1,7 +1,5 @@
 
-  # my potfolio
-
-  This is a code bundle for my potfolio. The original project is available at https://www.figma.com/design/nm7TV3wMxM5X97Jb1v9otF/my-potfolio.
+  # Sumner Solutions Website
 
   ## Running the code
 
